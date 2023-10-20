@@ -49,14 +49,22 @@ rm -rf flash-attention
 pip install -r requirements.txt zstandard
 ```
 
-## "Pinned" Version
+## Versions
 
-Since many requirements here were installed from git or built, here is a list of versions that could be the outcome, to help diagnose any issues that might arise in the future:
+Since many requirements/packages here were installed from git or file, here is a list of versions that were the outcome, to help diagnose any issues that might arise in the future:
 
 <details>
-  <summary>Show all package versions</summary>
+  <summary>Show all software versions</summary>
 
 ```
+$ python --version
+Python 3.9.18
+$ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2022 NVIDIA Corporation
+Built on Wed_Sep_21_10:33:58_PDT_2022
+Cuda compilation tools, release 11.8, V11.8.89
+Build cuda_11.8.r11.8/compiler.31833905_0
 $ pip freeze
 dropout-layer-norm @ file:///path/to/flash-attention/csrc/layer_norm
 einops==0.7.0
@@ -76,14 +84,6 @@ torch @ file:///path/to/torch-2.1.0-cp39-cp39-linux_x86_64.whl#sha256=fb6e26df0f
 typing_extensions==4.8.0
 xentropy-cuda-lib @ file:///path/to/flash-attention/csrc/xentropy
 xformers @ git+https://github.com/facebookresearch/xformers.git@de59cfc23bc42b42f90b95258a38477ce6a9c38b
-$ python --version
-Python 3.9.18
-$ nvcc --version
-nvcc: NVIDIA (R) Cuda compiler driver
-Copyright (c) 2005-2022 NVIDIA Corporation
-Built on Wed_Sep_21_10:33:58_PDT_2022
-Cuda compilation tools, release 11.8, V11.8.89
-Build cuda_11.8.r11.8/compiler.31833905_0
 ```
 
 </details>
