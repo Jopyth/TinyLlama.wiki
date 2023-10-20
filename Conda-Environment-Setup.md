@@ -44,3 +44,7 @@ cd ../..
 # to clean up disk space, you can use the following
 rm -rf flash-attention
 ```
+7. Install further dependencies:
+```bash
+pip install -r requirements.txt zstandard
+```
