@@ -33,7 +33,7 @@ pip install -v -U git+https://github.com/facebookresearch/xformers.git@main#egg=
 ```
 6. Install Flash Attention 2
 ```bash
-git clone https://github.com/Dao-AILab/flash-attention
+git clone https://github.com/Dao-AILab/flash-attention  # during setting this guide up, we cloned at commit 42832575d40d1b21c43ee570549cfa395e1f6e51
 cd flash-attention
 pip install packaging
 python setup.py install
