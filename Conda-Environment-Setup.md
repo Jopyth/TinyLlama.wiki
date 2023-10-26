@@ -16,7 +16,7 @@ conda activate ./conda-envs/bitorch-llm-training
 ```bash
 conda install -y -c "nvidia/label/cuda-11.8.0" cuda-toolkit
 ```
-3. Download customized (**todo**) Torch 2.1.0 (it allows gradients on INT tensors, built for Python 3.9 and CUDA 11.8) and install it with pip:
+3. [Download customized Torch 2.1.0](https://drive.google.com/drive/folders/1T22b8JhN-E3xbn3h332rI1VjqXONZeB7?usp=sharing) (it allows gradients on INT tensors, built for Python 3.9 and CUDA 11.8) and install it with pip:
 ```bash
 pip install torch-2.1.0-cp39-cp39-linux_x86_64.whl
 ```
